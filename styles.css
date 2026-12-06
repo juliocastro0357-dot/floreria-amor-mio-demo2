@@ -770,3 +770,35 @@ h1, h2, h3, .brand strong {
     max-width: 230px;
   }
 }
+
+
+.brand-logo {
+  height: 54px;
+  width: auto;
+  max-width: 190px;
+  object-fit: contain;
+  display: block;
+}
+
+.hero-logo-img {
+  max-height: 150px;
+  width: auto;
+  max-width: 240px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 0.9rem;
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.footer-logo {
+  height: 52px;
+  width: auto;
+  max-width: 185px;
+  object-fit: contain;
+  display: block;
+}

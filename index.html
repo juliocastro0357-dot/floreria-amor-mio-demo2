@@ -5,6 +5,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Florería Amor Mío | Arreglos Florales en Mexicali</title>
   <meta name="description" content="Arreglos florales frescos con entrega en Mexicali. Pedidos directos por WhatsApp desde Residencial Natura. Calificación 5.0 estrellas en Google Maps." />
+
+  <!-- Metadatos para WhatsApp / Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:site_name" content="Florería Amor Mío" />
+  <meta property="og:title" content="Florería Amor Mío · Arreglos Florales en Mexicali" />
+  <meta property="og:description" content="Ramos, cajas florales y detalles frescos con entrega coordinada en Mexicali. Cotiza directo por WhatsApp (+52 686 134 5594)." />
+  <meta property="og:url" content="https://juliocastro0357-dot.github.io/floreria-amor-mio-demo2/" />
+  <meta property="og:image" content="https://juliocastro0357-dot.github.io/floreria-amor-mio-demo2/assets/og-preview.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Florería Amor Mío - Arreglos florales en Mexicali" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Florería Amor Mío · Arreglos Florales en Mexicali" />
+  <meta name="twitter:description" content="Ramos, cajas florales y detalles frescos con entrega en Mexicali. Pedidos por WhatsApp (+52 686 134 5594)." />
+  <meta name="twitter:image" content="https://juliocastro0357-dot.github.io/floreria-amor-mio-demo2/assets/og-preview.jpg" />
+
+  <link rel="icon" type="image/png" href="assets/logo-amor-mio.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -15,12 +36,8 @@
   <!-- Barra superior -->
   <header class="navbar">
     <div class="container nav-inner">
-      <a href="#inicio" class="brand">
-        <span class="brand-mark">❀</span>
-        <div>
-          <strong>Florería Amor Mío</strong>
-          <small>Residencial Natura · Mexicali</small>
-        </div>
+      <a href="#inicio" class="brand" aria-label="Florería Amor Mío">
+        <img src="assets/logo-amor-mio.png" alt="Florería Amor Mío" class="brand-logo" />
       </a>
       <nav class="nav-links">
         <a href="#catalogo">Catálogo</a>
@@ -69,9 +86,7 @@
 
       <div class="hero-card">
         <div class="floral-art">
-          <div class="petal-circle">
-            <span class="emoji-bloom">💐</span>
-          </div>
+          <img src="assets/logo-amor-mio.png" alt="Logo Florería Amor Mío" class="hero-logo-img" />
           <span class="tag-float">Ramos · Cajas · Condolencias</span>
         </div>
         <div class="hero-card-body">
@@ -265,8 +280,8 @@
   <!-- Footer -->
   <footer class="footer">
     <div class="container footer-inner">
-      <div>
-        <strong>Florería Amor Mío</strong>
+      <div class="footer-brand">
+        <img src="assets/logo-amor-mio.png" alt="Florería Amor Mío" class="footer-logo" />
         <p>Av. del Cisne 983, Residencial Natura, 21395 Mexicali, B.C. · Tel. +52 686 134 5594</p>
       </div>
       <p class="credit">Propuesta web diseñada por <strong>SoffCreative</strong></p>
@@ -340,21 +355,14 @@
           `;
         }).join("");
 
-        // Si un archivo falla al cargar en el servidor, oculta su tarjeta sin romper el carrusel
         track.querySelectorAll("img, video").forEach(el => {
-          const handler = () => {
+          el.addEventListener("error", () => {
             const card = el.closest(".slide-card");
             if (card) card.remove();
-            const remaining = track.querySelectorAll(".slide-card").length;
-            if (remaining === 0) {
+            if (track.querySelectorAll(".slide-card").length === 0) {
               emptyEl.hidden = false;
             }
-          };
-          if (el.tagName === "IMG") {
-            el.addEventListener("error", handler, { once: true });
-          } else {
-            el.addEventListener("error", handler, { once: true });
-          }
+          }, { once: true });
         });
 
         track.scrollTo({ left: 0, behavior: "smooth" });
