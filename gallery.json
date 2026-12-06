@@ -185,21 +185,6 @@
     "title": "Arreglo #0037"
   },
   {
-    "file": "assets/galeria/video-0001.mp4",
-    "kind": "video",
-    "title": "Video #0001"
-  },
-  {
-    "file": "assets/galeria/video-0002.mp4",
-    "kind": "video",
-    "title": "Video #0002"
-  },
-  {
-    "file": "assets/galeria/video-0003.mp4",
-    "kind": "video",
-    "title": "Video #0003"
-  },
-  {
     "file": "assets/galeria/arreglo-0038.jpeg",
     "kind": "image",
     "title": "Arreglo #0038"
@@ -6868,5 +6853,20 @@
     "file": "assets/galeria/arreglo-1371.png",
     "kind": "image",
     "title": "Arreglo #1371"
+  },
+  {
+    "file": "assets/galeria/video-0001.mp4",
+    "kind": "video",
+    "title": "Video #0001"
+  },
+  {
+    "file": "assets/galeria/video-0002.mp4",
+    "kind": "video",
+    "title": "Video #0002"
+  },
+  {
+    "file": "assets/galeria/video-0003.mp4",
+    "kind": "video",
+    "title": "Video #0003"
   }
 ]
