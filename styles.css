@@ -773,20 +773,20 @@ h1, h2, h3, .brand strong {
 
 
 .brand-logo {
-  height: 40px;
+  height: 34px;
   width: auto;
-  max-width: 190px;
+  max-width: 130px;
   object-fit: contain;
   display: block;
 }
 
 .hero-logo-img {
-  max-height: 150px;
+  max-height: 115px;
   width: auto;
-  max-width: 240px;
+  max-width: 185px;
   object-fit: contain;
   display: block;
-  margin: 0 auto 0.9rem;
+  margin: 0 auto 0.85rem;
 }
 
 .footer-brand {
