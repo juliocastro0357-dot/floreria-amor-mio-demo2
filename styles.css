@@ -438,6 +438,7 @@ h1, h2, h3, .brand strong {
 
 .carousel-track {
   display: flex;
+  flex-direction: row;
   gap: 1.15rem;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
@@ -445,6 +446,7 @@ h1, h2, h3, .brand strong {
   padding: 0.4rem 0.2rem 1rem;
   scrollbar-width: thin;
   scrollbar-color: var(--coffee-mid) var(--cream);
+  width: 100%;
 }
 
 .carousel-arrow {
@@ -469,6 +471,7 @@ h1, h2, h3, .brand strong {
 
 .slide-card {
   flex: 0 0 265px;
+  max-width: 265px;
   scroll-snap-align: start;
   background: var(--white);
   border: 1px solid var(--border);
@@ -764,5 +767,6 @@ h1, h2, h3, .brand strong {
   }
   .slide-card {
     flex: 0 0 230px;
+    max-width: 230px;
   }
 }
